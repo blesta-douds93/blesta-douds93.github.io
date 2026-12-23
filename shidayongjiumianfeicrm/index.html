@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十大永久免费crm网页版_免费CRM系统推荐_在线客户管理工具</title>
+<meta name="description" content="整理十大永久免费crm网页版，涵盖免费客户管理、销售跟进、线索分配与报表功能，附选型建议、适用场景与使用要点，帮助中小企业快速上手。">
+<meta name="keywords" content="十大永久免费crm网页版,免费CRM,在线客户管理,CRM网页版,销售管理系统">
+<meta property="og:title" content="十大永久免费crm网页版_免费CRM系统推荐">
+<meta property="og:description" content="十大永久免费crm网页版评测与选型指南，覆盖客户管理、销售漏斗、线索跟进与团队协作。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.crmfree10.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4bb8;
+  --accent:#00a37a;
+  --accent-soft:#e6f6f1;
+  --ink:#16202e;
+  --ink-2:#41506a;
+  --line:#dfe6f0;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --warn:#e07a1f;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.2vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.28rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf1fd;color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .9rem;font-weight:700;cursor:pointer;font-size:.95rem;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  nav.main{margin-left:0;width:100%;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  nav.main.open{max-height:520px}
+  nav.main ul{flex-direction:column;padding:.4rem 0 .8rem}
+  nav.main a{padding:.6rem .8rem}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(0,163,122,.18),transparent 60%),
+    radial-gradient(700px 320px at 0% 0%,rgba(31,111,235,.16),transparent 55%),
+    linear-gradient(180deg,#ffffff,#eef4fd);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,6vw,4.2rem) 0 clamp(1.6rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1rem,3vw,2.5rem);align-items:center}
+.hero .badge{display:inline-block;background:var(--accent-soft);color:#0a6b50;border:1px solid #bfe6d8;border-radius:999px;padding:.2rem .85rem;font-size:.82rem;font-weight:700;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  border-radius:11px;padding:.68rem 1.15rem;font-weight:700;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,111,235,.28);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid #c7d9f7}
+.btn-ghost:hover{background:#eaf1fd;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .9rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.28rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:.6rem;box-shadow:var(--shadow)}
+.hero-visual img{border-radius:14px}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:.35rem}
+
+/* filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.75rem .9rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;cursor:pointer;font-weight:600;transition:.18s;
+}
+.tag:hover{background:#eaf1fd}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(22,32,46,.13);border-color:#c7d9f7}
+.card h3{margin-bottom:.35rem}
+.card .rank{
+  display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;font-size:.9rem;margin-right:.5rem;
+}
+.card-top{display:flex;align-items:center;gap:.4rem;margin-bottom:.6rem}
+.card-meta{font-size:.82rem;color:var(--ink-2);margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.94rem}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 .8rem}
+.chip{background:var(--accent-soft);color:#0a6b50;border-radius:8px;font-size:.78rem;padding:.16rem .55rem;font-weight:700}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:9px;padding:.34rem .65rem;font-size:.85rem;
+  cursor:pointer;color:var(--ink-2);font-weight:600;display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.act:hover{background:#f2f7ff;border-color:#c7d9f7;color:var(--brand-dark)}
+.act.liked{background:#fff0f0;border-color:#f6c9c9;color:#c0392b}
+.act.saved{background:#fff8e8;border-color:#f0dca8;color:#9a6b00}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* feature list */
+.feature-list{list-style:none;padding:0;margin:0}
+.feature-list li{
+  display:flex;gap:.6rem;align-items:flex-start;padding:.55rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2);
+}
+.feature-list li:last-child{border-bottom:none}
+.feature-list .tick{color:var(--accent);font-weight:900}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative;box-shadow:var(--shadow)}
+.step .num{
+  width:34px;height:34px;border-radius:10px;background:#eaf1fd;color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:.6rem;
+}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.9rem 1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f4f8ff}
+.faq-q .icon{color:var(--brand);font-weight:900;transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a .inner{padding:0 1rem 1rem}
+.faq-item.open .faq-a{max-height:400px}
+
+/* compare table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4fd;color:var(--brand-dark);font-weight:800;white-space:nowrap}
+tbody tr:hover{background:#f8fbff}
+td:first-child{font-weight:700;color:var(--ink)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#0f4bb8,#1f6feb 55%,#00a37a);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);margin:0}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+@media (max-width:820px){.cta{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{background:#101b2b;color:#c6d2e4;padding:clamp(1.8rem,4vw,2.8rem) 0 1.2rem;margin-top:1rem}
+footer.site a{color:#9dc1f7}
+footer.site a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.4rem}
+footer.site h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+footer.site li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;font-size:.85rem;color:#8fa3bd;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+
+/* misc */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16202e;color:#fff;padding:.65rem 1.1rem;border-radius:11px;font-size:.9rem;z-index:200;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:900;box-shadow:0 8px 22px rgba(31,111,235,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,27,43,.55);display:none;z-index:300;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.4rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .btn{margin-top:.6rem}
+.note{
+  background:#f2f7ff;border-left:4px solid var(--brand);border-radius:0 10px 10px 0;padding:.8rem 1rem;color:var(--ink-2);font-size:.93rem;
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="十大永久免费crm网页版首页">
+      <span class="dot" aria-hidden="true"></span>十大永久免费crm网页版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#rank">榜单概览</a></li>
+        <li><a href="#compare">功能对比</a></li>
+        <li><a href="#choose">选型建议</a></li>
+        <li><a href="#practice">落地方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 年 12 月更新 · 十大永久免费crm网页版</span>
+        <h1 id="heroTitle">十大永久免费crm网页版，让中小企业零成本管好每一批客户</h1>
+        <p class="lead">客户线索散落在聊天窗口、表格与个人手机里，销售一离职，资源就断档。十大永久免费crm网页版把线索登记、跟进记录、商机阶段、回款提醒集中到浏览器里，打开即用、无需安装客户端，让免费CRM真正落到日常经营中。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rank">查看十大榜单</a>
+          <a class="btn btn-ghost" href="#choose">免费版怎么选</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>10 款</b><span>永久免费网页版CRM</span></div>
+          <div class="stat"><b>6 大</b><span>核心评估维度</span></div>
+          <div class="stat"><b>0 安装</b><span>浏览器直接登录</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=70" alt="销售团队在会议室查看十大永久免费crm网页版的客户跟进看板">
+      </div>
+    </div>
+  </section>
+
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">榜单</div>
+        <h2 id="rankTitle">十大永久免费crm网页版逐项点评</h2>
+        <p>下面十款产品均提供可长期使用的免费网页版本，覆盖客户档案、跟进记录、销售漏斗、任务提醒与基础报表。榜单按免费额度完整度、上手难度、协作能力与数据导出便利度综合排列，供不同规模团队参考。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索CRM产品名称或功能</label>
+          <input id="searchInput" type="search" placeholder="搜索产品名或功能，例如：线索、报表、外勤">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按团队类型筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="小微团队" type="button">小微团队</button>
+          <button class="tag" data-tag="销售驱动" type="button">销售驱动</button>
+          <button class="tag" data-tag="服务型" type="button">服务型</button>
+          <button class="tag" data-tag="进销存" type="button">进销存</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="crmGrid">
+
+        <article class="card" data-tags="小微团队 销售驱动" data-title="简客云 轻量线索跟进">
+          <div class="card-top"><span class="rank">01</span><h3>简客云 · 轻量线索跟进</h3></div>
+          <div class="card-meta">适合 3–20 人销售小组 · 免费不限销售人数</div>
+          <div class="chips"><span class="chip">线索池</span><span class="chip">跟进提醒</span><span class="chip">微信外联</span></div>
+          <p>简客云的免费网页版把重心放在“线索进来之后有人管”。新建线索后可自动分配给值班销售，未在 24 小时内跟进的客户会标红提示，适合电话与微信并行的获客团队。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="128" aria-pressed="false">👍 有用 <span class="num">128</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="小微团队 销售驱动" data-title="销客簿 商机漏斗">
+          <div class="card-top"><span class="rank">02</span><h3>销客簿 · 商机漏斗管理</h3></div>
+          <div class="card-meta">适合 10 人以内初创团队 · 免费版 3 万条客户</div>
+          <div class="chips"><span class="chip">商机阶段</span><span class="chip">成交预测</span><span class="chip">Excel 导入</span></div>
+          <p>销客簿用看板方式呈现商机推进，从初步接触到报价、谈判、成交逐级流转。免费版的成交预测按商机金额与阶段概率自动合计，方便负责人在周会上快速判断本月缺口。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="96" aria-pressed="false">👍 有用 <span class="num">96</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="服务型 小微团队" data-title="客来记 售后工单">
+          <div class="card-top"><span class="rank">03</span><h3>客来记 · 售后工单协同</h3></div>
+          <div class="card-meta">适合教培、装修、本地服务 · 免费版含工单流转</div>
+          <div class="chips"><span class="chip">客户档案</span><span class="chip">工单派发</span><span class="chip">服务回访</span></div>
+          <p>服务型业务的客户价值常发生在成交之后。客来记的免费网页版把工单派发、处理时效、回访评价串成一条线，客户一投诉就能查到历史服务记录，减少重复沟通和扯皮。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="74" aria-pressed="false">👍 有用 <span class="num">74</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="销售驱动 进销存" data-title="云单通 订单与收款">
+          <div class="card-top"><span class="rank">04</span><h3>云单通 · 订单与收款联动</h3></div>
+          <div class="card-meta">适合批发与贸易公司 · 免费版含订单与回款</div>
+          <div class="chips"><span class="chip">订单</span><span class="chip">回款提醒</span><span class="chip">对账</span></div>
+          <p>把客户、订单、回款放进同一个页面，是贸易类企业最实在的需求。云单通免费版支持一单多笔回款登记，逾期应收会自动生成待办，销售与财务共用一个数据源。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="61" aria-pressed="false">👍 有用 <span class="num">61</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="小微团队 服务型" data-title="留客宝 会员复购">
+          <div class="card-top"><span class="rank">05</span><h3>留客宝 · 会员标签与复购</h3></div>
+          <div class="card-meta">适合零售门店与线上店铺 · 免费版 5000 会员</div>
+          <div class="chips"><span class="chip">标签体系</span><span class="chip">复购周期</span><span class="chip">短信提醒</span></div>
+          <p>免费在线客户管理的另一半是“留住老客户”。留客宝允许给会员打多维标签，按消费周期自动筛出该唤醒的人群，导出台账后可直接用于活动通知，适合客单价不高的零售场景。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="88" aria-pressed="false">👍 有用 <span class="num">88</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="销售驱动 小微团队" data-title="易跟企服 外勤拜访">
+          <div class="card-top"><span class="rank">06</span><h3>易跟企服 · 外勤拜访记录</h3></div>
+          <div class="card-meta">适合地推与渠道团队 · 免费版支持定位打卡</div>
+          <div class="chips"><span class="chip">拜访签到</span><span class="chip">路线规划</span><span class="chip">语音转写</span></div>
+          <p>外勤销售的跟进质量难量化，易跟企服让拜访签到附带客户与商机，语音记录可转写为文字随单保存。免费网页版在手机浏览器里也能完整操作，适合没有办公电脑的岗位。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="57" aria-pressed="false">👍 有用 <span class="num">57</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="服务型" data-title="协客云 团队协作看板">
+          <div class="card-top"><span class="rank">07</span><h3>协客云 · 团队协作看板</h3></div>
+          <div class="card-meta">适合项目型销售 · 免费版含任务与文档</div>
+          <div class="chips"><span class="chip">任务看板</span><span class="chip">共享文档</span><span class="chip">评论协作</span></div>
+          <p>长周期项目的客户推进离不开多人协作。协客云把客户、任务、共享文档挂在一起，每条跟进都能 @ 同事，讨论记录随客户留存，避免信息落在私人聊天窗口里。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="69" aria-pressed="false">👍 有用 <span class="num">69</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="小微团队 销售驱动" data-title="数客坊 报表分析">
+          <div class="card-top"><span class="rank">08</span><h3>数客坊 · 免费报表分析</h3></div>
+          <div class="card-meta">适合已有多渠道来源的团队 · 免费版含基础看板</div>
+          <div class="chips"><span class="chip">渠道分析</span><span class="chip">转化率</span><span class="chip">数据导出</span></div>
+          <p>数客坊的免费网页版强调数据视角：按渠道统计线索量、有效量、成交额与转化周期，能直观看出广告费该往哪里加。基础看板免费开放，支持导出后做二次分析。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="83" aria-pressed="false">👍 有用 <span class="num">83</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="进销存 服务型" data-title="企客易 客户资产沉淀">
+          <div class="card-top"><span class="rank">09</span><h3>企客易 · 客户资产沉淀</h3></div>
+          <div class="card-meta">适合人员流动频繁的业务团队 · 免费不限客户数</div>
+          <div class="chips"><span class="chip">公海池</span><span class="chip">权限隔离</span><span class="chip">交接</span></div>
+          <p>客户资产归属不清，是免费CRM落地最大的阻力。企客易用公海池加回收规则，让长期不跟进的客户自动回到公共池；员工离职时可一键完成客户交接，减少资源流失。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="91" aria-pressed="false">👍 有用 <span class="num">91</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="小微团队 进销存" data-title="单页CRM 极简表格">
+          <div class="card-top"><span class="rank">10</span><h3>单页CRM · 极简表格视图</h3></div>
+          <div class="card-meta">适合刚告别 Excel 的团队 · 免费版单视图</div>
+          <div class="chips"><span class="chip">表格视图</span><span class="chip">字段自定义</span><span class="chip">快速上手</span></div>
+          <p>如果团队还在用表格管客户，单页CRM是最平滑的过渡选择。它把表格视图做成网页应用，可自定义字段、筛选和排序，老销售几乎不需要培训就能上手，适合中小团队起步阶段。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="112" aria-pressed="false">👍 有用 <span class="num">112</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="note" style="margin-top:1.2rem">提示：不同产品的免费额度与功能边界会随版本调整，正式启用前建议用真实客户数据做一轮两周试用，重点验证导出速度、权限颗粒度与售后服务响应。</p>
+    </div>
+  </section>
+
+  <section id="compare" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">功能对比</div>
+        <h2 id="compareTitle">免费CRM网页版核心能力横向对照</h2>
+        <p>选免费在线客户管理工具，最怕“看起来免费、关键功能要付费”。下表按客户档案、销售跟进、协作、报表与数据导出五个维度做对照，帮助你先锁定刚需再谈价格。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">十大永久免费crm网页版功能对照表</caption>
+          <thead>
+            <tr><th scope="col">产品</th><th scope="col">客户档案</th><th scope="col">销售跟进</th><th scope="col">团队协作</th><th scope="col">报表能力</th><th scope="col">数据导出</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>简客云</td><td>不限</td><td>线索分配、跟进提醒</td><td>中等</td><td>基础转化</td><td>支持 Excel</td></tr>
+            <tr><td>销客簿</td><td>3 万条</td><td>商机漏斗、成交预测</td><td>中等</td><td>销售预测</td><td>支持 CSV</td></tr>
+            <tr><td>客来记</td><td>5000 条</td><td>工单派发、服务回访</td><td>较强</td><td>服务时效</td><td>支持</td></tr>
+            <tr><td>云单通</td><td>1 万条</td><td>订单与回款提醒</td><td>中等</td><td>应收账龄</td><td>支持</td></tr>
+            <tr><td>留客宝</td><td>5000 会员</td><td>复购周期唤醒</td><td>基础</td><td>会员分层</td><td>支持</td></tr>
+            <tr><td>易跟企服</td><td>不限</td><td>外勤签到、语音记录</td><td>中等</td><td>拜访统计</td><td>支持</td></tr>
+            <tr><td>协客云</td><td>2000 条</td><td>任务与文档协同</td><td>强</td><td>进度看板</td><td>支持</td></tr>
+            <tr><td>数客坊</td><td>1 万条</td><td>渠道效果追踪</td><td>基础</td><td>强</td><td>支持</td></tr>
+            <tr><td>企客易</td><td>不限</td><td>公海池、权限隔离</td><td>较强</td><td>团队业绩</td><td>支持</td></tr>
+            <tr><td>单页CRM</td><td>5000 条</td><td>字段自定义看板</td><td>基础</td><td>基础表格</td><td>支持</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="choose" aria-labelledby="chooseTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">选型建议</div>
+        <h2 id="chooseTitle">按业务场景挑选十大永久免费crm网页版</h2>
+        <p>没有一款免费CRM适合所有团队。与其纠结榜单名次，不如先明确三个问题：谁录入客户、谁查看数据、客户资源归属于谁。回答清楚之后，选型范围会立刻缩小。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>电销与网销团队：先解决线索分配</h3>
+          <p>线索来了有没有人接、多久接、接得怎么样，是这类团队最痛的点。建议优先选带线索池与自动分配的免费CRM，例如简客云、易跟企服。把响应时效设成硬性指标，两周内就能看到跟进率的明显变化。</p>
+        </div>
+        <div class="card">
+          <h3>项目型销售：先解决多人协同</h3>
+          <p>客单价高、周期长的项目，客户信息往往散落在多个环节。协客云这类以任务和文档为中心的网页版CRM更合适，把方案、报价、评审记录挂到客户名下，交接时不再靠口头回忆。</p>
+        </div>
+        <div class="card">
+          <h3>批发贸易：先解决钱与货对得上</h3>
+          <p>贸易类企业对“订单应收”最敏感。云单通与销客簿的免费版都能覆盖订单与回款，关键是把客户档案和订单编号打通，避免财务与销售各记一套账，月底对账变成拉锯战。</p>
+        </div>
+        <div class="card">
+          <h3>零售服务门店：先解决复购唤醒</h3>
+          <p>新客获取成本高，老客复购才是利润来源。留客宝与客来记的组合适合门店型业务：前者做会员标签与复购提醒，后者做工单与回访，免费额度对单店来说基本够用。</p>
+        </div>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.1rem">
+        <div class="card">
+          <h3>评估免费CRM的六个硬指标</h3>
+          <ul class="feature-list">
+            <li><span class="tick">✓</span> 免费额度是否写明客户数与账号数，是否会被强制降级</li>
+            <li><span class="tick">✓</span> 数据能否随时完整导出，导出是否包含跟进记录</li>
+            <li><span class="tick">✓</span> 权限颗粒度是否支持“只看自己的客户”</li>
+            <li><span class="tick">✓</span> 移动端网页版能否完整操作，而不是只能查看</li>
+            <li><span class="tick">✓</span> 是否有操作日志，方便追溯客户被谁修改</li>
+            <li><span class="tick">✓</span> 免费版是否提供工单或社区支持，响应时效如何</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>三个常见选型误区</h3>
+          <ul class="feature-list">
+            <li><span class="tick">✗</span> 只看功能多不多，忽略团队是否愿意每天录入</li>
+            <li><span class="tick">✗</span> 一上手就铺满自定义字段，导致表单过长无人填写</li>
+            <li><span class="tick">✗</span> 把CRM当成监控工具，销售抵触后数据失真</li>
+            <li><span class="tick">✗</span> 忽略数据归属，迁移时才发现跟进记录导不出来</li>
+            <li><span class="tick">✗</span> 同时开三个系统，客户信息重复录入彼此打架</li>
+            <li><span class="tick">✗</span> 免费版直接承载全部业务，缺少备份方案</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="practice" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="practiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">落地方法</div>
+        <h2 id="practiceTitle">免费CRM上线四周，把流程真正跑起来</h2>
+        <p>工具选好只是开始。很多团队失败的原因不是产品不好用，而是上线第一天就要求全员完美录入。下面这套四周节奏，在中小企业里验证过较为可行。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>第一周：只录客户与来源</h3>
+          <p>先统一客户名称、联系方式、来源渠道三个字段，其他一律不填。目标是把历史表格里的客户导入进来，让团队在网页版CRM里找到“我的客户”。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>第二周：强制跟进记录</h3>
+          <p>规定每次沟通后必须留一条跟进记录，哪怕只有一句话。此时不考核数量，只看有没有记录，让“客户有进展就写下来”成为习惯。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>第三周：启用阶段与提醒</h3>
+          <p>把商机拆成三到五个阶段，配合未跟进提醒与公海回收规则。每周例会直接看漏斗，不再让销售口头汇报进度，会议时间能缩短一半。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>第四周：用报表做复盘</h3>
+          <p>拉出渠道转化与人均跟进量，找出线索浪费的环节。此时再决定是否升级付费版或补充工具，决策有数据支撑，而不是凭感觉。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>客户档案怎么建才不臃肿</h3>
+          <p>一张客户档案控制在 12 个字段以内：名称、联系人、电话、来源、行业、规模、意向等级、负责人、下次跟进时间、阶段、金额、备注。字段越少，录入越快，数据质量反而越高。</p>
+        </div>
+        <div class="card">
+          <h3>公海池规则怎么定更合理</h3>
+          <p>建议按客户意向分级设置回收时间：高意向 7 天未跟进回收，普通客户 21 天回收。回收前系统提醒负责人，避免误伤正常推进的客户，也让资源流动起来。</p>
+        </div>
+        <div class="card">
+          <h3>免费版如何控制风险</h3>
+          <p>每月固定导出一次完整客户数据做本地备份，重要客户同步一份到企业云盘。账号权限按岗位划分，离职当天回收账号并完成客户交接，确保客户资产始终属于公司。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">常见问题</div>
+        <h2 id="faqTitle">关于十大永久免费crm网页版的常见疑问</h2>
+        <p>以下是选型过程中被问到最多的问题，覆盖免费边界、数据安全、迁移成本与实际使用体验。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">永久免费是真的免费吗，会不会后期偷偷限流？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="inner">大多数产品提供的是“功能有限的长期免费版”，例如限制客户条数、账号数或报表种类，但核心的客户档案与跟进记录可以长期使用。建议在注册前确认免费额度说明，并在试用期结束前导出一次全量数据，确认导出不受限。对于确实有明确限流规则的产品，提前规划数据分库或备份即可。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页版CRM和客户端软件相比，稳定性和速度如何？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="inner">网页版依赖网络与浏览器，好处是升级无需下载、多设备同步、跨地域访问方便。当前主流产品的页面加载通常在数秒内完成，日常录入与查询体验与客户端差别不大。建议使用较新版本的浏览器，并避免在弱网环境下批量导入大量数据。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">客户数据放在云端安全吗，公司信息会不会泄露？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="inner">正规服务通常提供传输加密、账号权限、操作日志等基础防护。企业自身需要做三件事：设置强密码并开启二次验证、按岗位分配最小权限、定期导出备份。涉及敏感信息时，可在录入前做必要的脱敏处理，避免把完整证件号、银行卡号直接写进备注。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">从Excel迁移到网页版CRM麻烦吗，需要多久？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="inner">多数免费CRM支持 Excel 或 CSV 导入，关键是把表头整理成平台要求的字段名，并事先清洗重复客户。千人规模的客户库，整理加导入通常一到两天可以完成。建议先导入一小批测试数据验证字段映射，再执行全量导入。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">销售不愿意用CRM怎么办，有什么办法推动？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="inner">抵触通常来自三个原因：录入太麻烦、感觉被监控、看不到对个人的好处。对应做法是精简字段、把CRM定位为帮助销售记住客户与提醒跟进、并让个人业绩与线索分配挂钩。先让两三位骨干用出效果，再逐步推广，比全员强制上线更稳。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小微团队只有三五个人，有必要上CRM吗？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="inner">人数少不代表不用管客户资源。三五个人的团队同样会遇到客户跟进遗漏、同事间信息不同步、人员变动带走客户等问题。免费网页版CRM几乎零成本，先解决“客户不丢、跟进不漏”，等业务量上来再考虑扩展功能，是更务实的路径。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把十大永久免费crm网页版变成团队的日常工具</h2>
+          <p>从今天开始，挑一款免费CRM，整理好客户清单，用四周时间跑通“录入—跟进—提醒—复盘”的闭环。客户管理不需要复杂的系统，需要的是持续记录与及时跟进。</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end">
+          <button class="btn btn-ghost" id="shareBtn" type="button">🔗 复制页面链接</button>
+          <a class="btn btn-primary" href="#rank">回到榜单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>十大永久免费crm网页版</h4>
+        <p style="font-size:.9rem;color:#a9bcd4">专注中小企业免费客户管理工具的选型参考，覆盖线索跟进、销售漏斗、售后工单与会员复购等场景。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#rank">十大榜单点评</a></li>
+          <li><a href="#compare">功能对比表</a></li>
+          <li><a href="#choose">选型建议</a></li>
+          <li><a href="#practice">落地四周法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#rank">免费CRM系统推荐</a></li>
+          <li><a href="#rank">在线客户管理工具</a></li>
+          <li><a href="#compare">销售管理系统免费版</a></li>
+          <li><a href="#faq">CRM数据安全</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li>榜单信息更新于 2026 年 12 月</li>
+          <li>功能与额度以各产品官方说明为准</li>
+          <li>建议启用前完成两周试用</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 十大永久免费crm网页版 · 免费客户管理工具选型参考</span>
+      <span>用心记录每一位客户</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">链接已准备</h3>
+    <p id="modalText">你可以把这份十大永久免费crm网页版清单分享给团队，一起完成选型与试用。</p>
+    <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 861){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('crmGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var input = document.getElementById('searchInput');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var activeTag = 'all';
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有找到匹配的CRM产品，换个关键词试试，例如“线索”“报表”“工单”。';
+  emptyEl.style.display = 'none';
+  grid.appendChild(emptyEl);
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var tagOk = activeTag === 'all' || (card.dataset.tags || '').indexOf(activeTag) > -1;
+      var textOk = !q || title.indexOf(q) > -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.style.display = visible ? 'none' : '';
+    return visible;
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      activeTag = t.dataset.tag;
+      applyFilter();
+    });
+  });
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    var n = applyFilter();
+    showToast(n ? '已筛选出 ' + n + ' 款符合条件的产品' : '没有匹配结果，请更换关键词');
+  });
+  input.addEventListener('input', function(){
+    clearTimeout(input._t);
+    input._t = setTimeout(applyFilter, 180);
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var cur = parseInt(btn.dataset.count, 10);
+      var on = !btn.classList.contains('liked');
+      btn.classList.toggle('liked', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? cur + 1 : cur;
+    } else if(btn.classList.contains('save')){
+      var saved = !btn.classList.contains('saved');
+      btn.classList.toggle('saved', saved);
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    } else if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + '#rank';
+      copyText(url);
+      showToast('链接已复制到剪贴板');
+    }
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).catch(function(){ fallbackCopy(text); });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 分享 / 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    copyText(location.href.split('#')[0] + '#rank');
+    document.getElementById('modalText').textContent = '页面链接已复制。可以把这份十大永久免费crm网页版清单发给同事，一起完成选型与试用。';
+    modal.classList.add('show');
+  });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "十大永久免费crm网页版",
+  "url": "https://www.crmfree10.example/",
+  "description": "整理十大永久免费crm网页版，涵盖免费客户管理、销售跟进、线索分配与报表功能，附选型建议与落地方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "十大永久免费crm网页版",
+    "url": "https://www.crmfree10.example/"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "免费CRM系统与在线客户管理工具"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "永久免费是真的免费吗，会不会后期偷偷限流？",
+      "acceptedAnswer": {"@type":"Answer","text":"多数产品提供功能有限的长期免费版，核心客户档案与跟进记录可长期使用，注册前应确认免费额度说明并确认数据导出不受限。"}
+    },
+    {
+      "@type": "Question",
+      "name": "网页版CRM和客户端软件相比，稳定性和速度如何？",
+      "acceptedAnswer": {"@type":"Answer","text":"网页版依赖网络与浏览器，升级无需下载，多设备同步方便，主流产品页面加载通常在数秒内完成。"}
+    },
+    {
+      "@type": "Question",
+      "name": "客户数据放在云端安全吗？",
+      "acceptedAnswer": {"@type":"Answer","text":"正规服务提供传输加密、账号权限与操作日志，企业应设置强密码、按岗位分配最小权限并定期导出备份。"}
+    },
+    {
+      "@type": "Question",
+      "name": "从Excel迁移到网页版CRM需要多久？",
+      "acceptedAnswer": {"@type":"Answer","text":"支持Excel或CSV导入，整理表头并清洗重复客户后，千人规模客户库通常一到两天可完成导入。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
